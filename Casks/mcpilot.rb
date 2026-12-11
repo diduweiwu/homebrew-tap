@@ -1,11 +1,11 @@
 cask "mcpilot" do
-  version "0.2.18"
-  sha256 "4be4df5f211171ca8eb9724eb60745614915c43e74a2a0bdf1108487a60d1817"
+  version "0.2.19"
+  sha256 "08050b499b1d3042942fa345bcbda994f4fa30d78d4fe72cd77b8bb02d5ff096"
 
-  url "https://github.com/diduweiwu/mcp-polit/releases/download/v#{version}/MCPilot_#{version}_universal.dmg"
+  url "https://github.com/diduweiwu/mcp-pilot/releases/download/v#{version}/MCPilot_#{version}_universal.dmg"
   name "MCPilot"
   desc "Local MCP (Model Context Protocol) Inspector desktop client"
-  homepage "https://github.com/diduweiwu/mcp-polit"
+  homepage "https://github.com/diduweiwu/mcp-pilot"
 
   livecheck do
     url :url
