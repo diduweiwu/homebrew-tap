@@ -1,6 +1,6 @@
 cask "mcpilot" do
-  version "0.2.20"
-  sha256 "a9ed0faec081db2486954faaa507f48b345b84abe9bcf07756315816810c58f3"
+  version "0.2.21"
+  sha256 "280b1f21651e9153192f3b0768760168e8ba851c93edc3a529f3693d58b772ce"
 
   url "https://github.com/diduweiwu/mcp-pilot/releases/download/v#{version}/MCPilot_#{version}_universal.dmg"
   name "MCPilot"
